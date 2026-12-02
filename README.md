@@ -120,7 +120,11 @@ the credential would publish the harness.
   [release notes](https://github.com/deepseek-ai/deepseek-harness/releases) — the web surface, the
   trust fence and the MCP client are all young and change between rcs; 0.1.7 changed the sign-in
   redirect from `/` to `./`, which the Caddyfile's loop guard has to match.
-- mise: bump `MISE_VERSION` and the two digests.
+- mise: bump `MISE_VERSION` and the two digests. 2026.12.1 (pinned 2026-12-02) removed the `ubi:`
+  backend and some old config spellings (`env.mise.*`, `value`/`values` in `_.file`/`_.path`/`_.source`
+  tables, `shorthands_file`); a global config under `/data/mise/config` that uses them needs the
+  replacements in the [2026.11.15](https://github.com/jdx/mise/releases/tag/v2026.11.15) and
+  [2026.12.0](https://github.com/jdx/mise/releases/tag/v2026.12.0) notes.
 - LongMemory: pinned in its own template repository.
 
 ## Files
