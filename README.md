@@ -120,7 +120,12 @@ the credential would publish the harness.
   [release notes](https://github.com/deepseek-ai/deepseek-harness/releases) — the web surface, the
   trust fence and the MCP client are all young and change between rcs; 0.1.7 changed the sign-in
   redirect from `/` to `./`, which the Caddyfile's loop guard has to match.
-- mise: bump `MISE_VERSION` and the two digests. 2026.12.1 (pinned 2026-12-02) removed the `ubi:`
+- mise: bump `MISE_VERSION` and the two digests. 2026.12.18 (pinned 2026-12-27) changes nothing the
+  image sets up; it matters only for tools you added yourself. The registry no longer falls back to
+  third-party asdf plugins (2026.12.3): installed plugins stay, an explicit `asdf:owner/repo` key still
+  works, and a shorthand whose other backends you disabled now fails. `mise lock` fails instead of
+  warning when a pypi tool's uv is configured but not installed (2026.12.6). An empty `CI`, `CI=0` and
+  `CI=false` no longer count as CI (2026.12.17). 2026.12.1 removed the `ubi:`
   backend and some old config spellings (`env.mise.*`, `value`/`values` in `_.file`/`_.path`/`_.source`
   tables, `shorthands_file`); a global config under `/data/mise/config` that uses them needs the
   replacements in the [2026.11.15](https://github.com/jdx/mise/releases/tag/v2026.11.15) and
