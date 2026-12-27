@@ -9,9 +9,9 @@ FROM node:22-bookworm-slim
 ARG DSH_VERSION=0.1.7-rc.2
 # mise gives the box any toolchain (python, go, rust, another node) without rebuilding
 # this image. Its data lives on the volume, so installs persist across redeploys.
-ARG MISE_VERSION=v2026.12.1
-ARG MISE_SHA256_AMD64=30df70ba1573f1a904d34ca07f2004a48f7ceb134b4d4fc2b716d33bca6ccaa6
-ARG MISE_SHA256_ARM64=59cdec694a1d3f51106732c914740b79e8505c9f003e340f2e3af09757cc70b5
+ARG MISE_VERSION=v2026.12.18
+ARG MISE_SHA256_AMD64=242c1857896a8784cc23591a21edbd31cfe868e362946e01e5afee5106bb7b23
+ARG MISE_SHA256_ARM64=b5879cc14029d1841f5ef1123052fb4ab1ac0feb720ed1a7e4fd034553963e63
 ARG TARGETARCH
 
 # Workstation tooling for the agent's shell. git is a hard requirement: the agent
